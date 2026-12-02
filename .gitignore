@@ -1,0 +1,14 @@
+# Auditorias privadas e arquivos de trabalho locais
+/auditoria/
+/auditorias/
+/privado/
+/backups/
+relatorio-auditoria*
+relatorio_auditoria*
+
+# Configurações locais e arquivos temporários de editores
+.env
+.env.*
+*.bak
+*.swp
+*~

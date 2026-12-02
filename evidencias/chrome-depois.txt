@@ -1,0 +1,55 @@
+EVIDÊNCIA 03 — GOOGLE CHROME APÓS A INTERVENÇÃO
+==============================================
+
+Data: 01/12/2026
+Aplicação: Google Chrome
+ID do nó na sessão investigada: 98
+Ferramenta: pw-cli
+
+MEDIDA PREVENTIVA
+-----------------
+
+Redução preventiva do volume da saída padrão:
+
+wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.3
+
+INTERVENÇÃO
+-----------
+
+pw-cli set-param 98 Props '{ volume: 1.0 }'
+
+VERIFICAÇÃO
+-----------
+
+pw-cli enum-params 98 Props | head -n 8
+
+Extrato dos parâmetros observados:
+
+volume:
+    Float 1,000000
+
+mute:
+    Bool false
+
+COMPARAÇÃO
+----------
+
+Ganho anterior: 0,003906
+Ganho posterior: 1,000000
+
+Ganho em decibéis antes da intervenção: aproximadamente −48,16 dB
+Ganho em decibéis após a intervenção: 0 dB
+
+RESULTADO
+---------
+
+Recuperação audível do volume do Google Chrome confirmada.
+
+A restauração do ganho escalar foi validada por inspeção posterior do parâmetro.
+
+NOTA
+----
+
+Este registro contém extratos dos resultados observados, com separador decimal em português, e cálculos derivados. Os comandos registram a intervenção manual e o ID temporário da sessão investigada.
+
+A recuperação do fluxo foi confirmada. A causa raiz da anomalia permanece indeterminada.

@@ -1,0 +1,56 @@
+EVIDÊNCIA 01 — GOOGLE CHROME ANTES DA INTERVENÇÃO
+================================================
+
+Data: 01/12/2026
+Aplicação: Google Chrome
+ID do nó na sessão investigada: 98
+Ferramenta: pw-cli
+
+Comando executado:
+
+pw-cli enum-params 98 Props
+
+Extrato dos parâmetros observados:
+
+volume:
+    Float 0,003906
+
+mute:
+    Bool false
+
+channelVolumes:
+    Float 1,000000
+    Float 1,000000
+
+softMute:
+    Bool false
+
+softVolumes:
+    Float 1,000000
+    Float 1,000000
+
+monitorMute:
+    Bool false
+
+monitorVolumes:
+    Float 1,000000
+    Float 1,000000
+
+ANÁLISE
+-------
+
+Ganho escalar: 0,003906
+Ganho relativo: 0,3906%
+Ganho em decibéis em relação ao ganho unitário: aproximadamente −48,16 dB
+
+O fluxo apresentava uma atenuação anormal, apesar de os volumes individuais dos canais permanecerem no ganho unitário.
+
+RESULTADO
+---------
+
+Anomalia identificada no parâmetro Props.volume.
+
+NOTA
+----
+
+Extrato organizado dos parâmetros observados, com separador decimal em português. O comando registra o ID temporário da sessão investigada.

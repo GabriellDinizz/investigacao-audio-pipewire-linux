@@ -1,0 +1,49 @@
+EVIDÊNCIA 04 — TESTE POSTERIOR COM MICROFONE
+===========================================
+
+Data: 01/12/2026
+Aplicação monitorada: Google Chrome
+ID do nó na sessão investigada: 98
+
+OBJETIVO
+--------
+
+Verificar se a utilização posterior do microfone durante uma conversa com o ChatGPT provocaria novamente a atenuação do ganho escalar.
+
+PROCEDIMENTO
+------------
+
+1. Utilização do microfone durante uma conversa.
+2. Verificação posterior da reprodução sonora.
+3. Inspeção do parâmetro interno do fluxo.
+
+Comando executado:
+
+pw-cli enum-params 98 Props | head -n 8
+
+Extrato dos parâmetros observados:
+
+volume:
+    Float 1,000000
+
+mute:
+    Bool false
+
+RESULTADO
+---------
+
+Ganho escalar preservado.
+Reprodução sonora normal.
+Recorrência da anomalia não observada durante o teste.
+
+CONCLUSÃO
+---------
+
+A utilização do microfone, nas condições testadas, não reproduziu a falha original.
+
+A hipótese de falha na restauração do ganho após audio ducking segue sem confirmação experimental.
+
+NOTA
+----
+
+Teste funcional posterior à recuperação, com o extrato dos parâmetros organizado em português. O comando registra o ID temporário da sessão investigada. A reprodução controlada da falha original permanece em aberto.

@@ -1,0 +1,49 @@
+EVIDÊNCIA 02 — MOZILLA FIREFOX COMO REFERÊNCIA
+=============================================
+
+Data: 01/12/2026
+Aplicação: Mozilla Firefox
+ID do nó na sessão investigada: 69
+Ferramenta: pw-cli
+
+Comando executado:
+
+pw-cli enum-params 69 Props
+
+Extrato dos parâmetros observados:
+
+volume:
+    Float 1,000000
+
+mute:
+    Bool false
+
+channelVolumes:
+    Float 1,000000
+    Float 1,000000
+
+softMute:
+    Bool false
+
+softVolumes:
+    Float 1,000000
+    Float 1,000000
+
+ANÁLISE
+-------
+
+Ganho escalar: 1,000000
+Ganho relativo: 100%
+Ganho em decibéis em relação ao ganho unitário: 0 dB
+
+O Mozilla Firefox apresentava reprodução sonora normal.
+
+RESULTADO
+---------
+
+Fluxo utilizado como referência comparativa funcional para a investigação do Google Chrome.
+
+NOTA
+----
+
+Extrato organizado dos parâmetros observados, com separador decimal em português. O comando registra o ID temporário da sessão investigada.
